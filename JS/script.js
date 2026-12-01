@@ -43,3 +43,22 @@ function remover(posicao) {
 
     atualizarCarrinho();
 }
+function finalizarCompra() {
+
+    let pagamento = document.getElementById("forma-pagamento").value;
+
+    if (carrinho.length == 0) {
+        alert("Seu carrinho está vazio!");
+    }
+
+    else if (pagamento == "") {
+        alert("Escolha uma forma de pagamento!");
+    }
+
+    else {
+        alert("Pedido realizado com sucesso! Forma de pagamento: " + pagamento);
+
+        carrinho = [];
+        atualizarCarrinho();
+    }
+}

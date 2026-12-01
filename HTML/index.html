@@ -26,6 +26,7 @@
     <section id="inicio">
         <h2>Bem-vinda à nossa loja!</h2>
         <p>Os melhores esmaltes para deixar suas unhas lindas.</p>
+        <img src="../IMG/banner.png" alt="Banner Ametista" class="banner">
     </section>
 
     <section id="produtos">
@@ -64,8 +65,27 @@
         <h3>Total: R$ <span id="total">0.00</span></h3>
     </section>
 
+    <section id="pagamento">
+    <h2>Finalizar compra</h2>
+
+    <h3>Forma de pagamento:</h3>
+
+    <select id="forma-pagamento">
+        <option value="">Escolha uma opção</option>
+        <option value="Pix">Pix</option>
+        <option value="Cartão">Cartão</option>
+        <option value="Dinheiro">Dinheiro</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="finalizarCompra()">
+        Confirmar pedido
+    </button>
+</section>
+
     <footer>
-        <p>Violeta Esmalteria - 2026</p>
+        <p>Ametista - 2026</p>
     </footer>
 
     <script src="../JS/script.js"></script>
